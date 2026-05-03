@@ -1,0 +1,6 @@
+#include "Generated.xcconfig"
+
+// Pass MAPS_API_KEY from Flutter dart-define or build settings.
+// Override locally with `MAPS_API_KEY=YOUR_KEY` in ~/.zshenv,
+// or via xcodebuild ... MAPS_API_KEY=YOUR_KEY.
+MAPS_API_KEY = $(inherited)
